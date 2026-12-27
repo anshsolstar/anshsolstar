@@ -44,13 +44,16 @@ Satellite images aren’t always sharp. I’m working on a project to help image
 
 ## Space and study
 
-The things I want to learn and build around:
+The things I am exploring and build around:
 
-- 🚀 **Aerospace and rocketry**: how things get off the ground and into orbit
-- 🪐 **Physics**: the rules underneath all of it
-- 🧬 **Astrobiology**: where else life could exist
-- 🧑‍🚀 **Bioastronautics**: how the human body copes in space
-- 🛰️ **Space tech and AI**: tools that help us see and explore
+-  **Aerospace and rocketry**
+-  **Physics**
+-  **Astrobiology**
+-  **Bioastronautics**
+-  **Space tech and AI**
+-  **Entrepreneurship**
+-  **Leadership**
+-  **Psychology**
 
 ## Find me
 
