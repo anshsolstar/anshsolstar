@@ -70,9 +70,6 @@ The things I am exploring and build around:
 - X: [@anshsolstar](https://x.com/anshsolstar)
 - Email: [anshsolanki5050@gmail.com](mailto:nshsolanki5050@gmail.com)
 
-
-If you’re into space, hardware or computer vision, say hello. Opening an issue on [RetroDeX](https://github.com/anshsolstar/RetroDeX/issues) works too.
-
 ---
 
 <sub>About the black hole: each character follows a ray of light bent by a non-spinning (Schwarzschild) black hole, which is why the far side of the disk shows up above and below the shadow. One side is brighter because that gas is moving toward you. Source: <a href="scripts/blackhole.py">blackhole.py</a>.</sub>
