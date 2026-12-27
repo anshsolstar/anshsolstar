@@ -42,7 +42,7 @@ Satellite images aren’t always sharp. I’m working on a project to help image
 
 <sub>An illustration with a made-up scene, not real data or results.</sub>
 
-## Space and study
+## Things I'm interested and studying
 
 The things I am exploring and build around:
 
