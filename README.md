@@ -46,24 +46,30 @@ Satellite images aren’t always sharp. I’m working on a project to help image
 
 The things I am exploring and build around:
 
--  **Aerospace and rocketry**
--  **Physics**
--  **Astrobiology**
--  **Bioastronautics**
--  **Space tech and AI**
--  **Entrepreneurship**
--  **Leadership**
+-  **Aerospace and rocketry**            
+-  **Physics**                           
+-  **Astrobiology**                     
+-  **Bioastronautics**                  
+-  **Space tech and AI**                
+-  **Entrepreneurship**              
+-  **Leadership**                        
+-  **Philosophy**
+-  **Neuroscience**
 -  **Psychology**
+-  **Finance**
+-  **Economics**
+-  **Gamedev**
+-  **Language**
+-  **Hardware**
+#### And many more, I'm just exploring. 
 
 ## Find me
 
 - GitHub: [@anshsolstar](https://github.com/anshsolstar)
+- LinkedIn: [Ansh Solanki](https://www.linkedin.com/in/ansh-solanki)
+- X: [@anshsolstar](https://x.com/anshsolstar)
+- Email: [anshsolanki5050@gmail.com](mailto:nshsolanki5050@gmail.com)
 
-<!-- Fill in the ones you want public, then delete the arrow lines around them.
-- LinkedIn: [Ansh Solanki](https://www.linkedin.com/in/YOUR-ID)
-- X: [@YOUR-HANDLE](https://x.com/YOUR-HANDLE)
-- Email: [you@example.com](mailto:you@example.com)
--->
 
 If you’re into space, hardware or computer vision, say hello. Opening an issue on [RetroDeX](https://github.com/anshsolstar/RetroDeX/issues) works too.
 
